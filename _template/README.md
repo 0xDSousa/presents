@@ -7,7 +7,7 @@
 - **Video**: [Watch on YouTube](https://www.youtube.com/watch?v=VIDEO_ID)
 
 <!-- Uncomment and replace VIDEO_ID once the recording is live:
-[![Watch the talk](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Watch the talk](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 -->
 
 ## Abstract

@@ -6,7 +6,7 @@
 - **Slides**: [slides.pdf](./slides.pdf) <!-- Optionally add interactive link: · [Interactive (Google Slides)](https://docs.google.com/presentation/d/ID/present) -->
 - **Video**: [Watch on YouTube](https://www.youtube.com/watch?v=3lva99-vVf4)
 
-[![Watch BSides Lisbon 2025 talk on YouTube](https://img.youtube.com/vi/3lva99-vVf4/hqdefault.jpg)](https://www.youtube.com/watch?v=3lva99-vVf4)
+[![Watch BSides Lisbon 2025 talk on YouTube](https://img.youtube.com/vi/3lva99-vVf4/maxresdefault.jpg)](https://www.youtube.com/watch?v=3lva99-vVf4)
 
 ## Abstract
 

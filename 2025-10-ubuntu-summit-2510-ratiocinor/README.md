@@ -6,7 +6,7 @@
 - **Slides**: *Coming soon* <!-- Export from Google Slides as slides.pdf and replace with: [slides.pdf](./slides.pdf) -->
 - **Video**: [Watch on YouTube](https://www.youtube.com/watch?v=GvCe6wNkP-g)
 
-[![Watch Ratiocinor, ergo mente aegrotare possum on YouTube](https://img.youtube.com/vi/GvCe6wNkP-g/hqdefault.jpg)](https://www.youtube.com/watch?v=GvCe6wNkP-g)
+[![Watch Ratiocinor, ergo mente aegrotare possum on YouTube](https://img.youtube.com/vi/GvCe6wNkP-g/maxresdefault.jpg)](https://www.youtube.com/watch?v=GvCe6wNkP-g)
 
 ## Abstract
 

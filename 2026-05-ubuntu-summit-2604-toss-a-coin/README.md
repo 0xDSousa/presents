@@ -6,7 +6,7 @@
 - **Slides**: *Coming soon* <!-- Export from Google Slides as slides.pdf and replace with: [slides.pdf](./slides.pdf) -->
 - **Video**: [Watch on YouTube](https://www.youtube.com/watch?v=a0GR1D7Q4_Y)
 
-[![Watch Toss a Coin to Your Maintainer on YouTube](https://img.youtube.com/vi/a0GR1D7Q4_Y/hqdefault.jpg)](https://www.youtube.com/watch?v=a0GR1D7Q4_Y)
+[![Watch Toss a Coin to Your Maintainer on YouTube](https://img.youtube.com/vi/a0GR1D7Q4_Y/maxresdefault.jpg)](https://www.youtube.com/watch?v=a0GR1D7Q4_Y)
 
 ## Abstract
 

@@ -6,7 +6,7 @@
 - **Slides**: [slides.pdf](./slides.pdf) <!-- Optionally add interactive link: · [Interactive (Google Slides)](https://docs.google.com/presentation/d/ID/present) -->
 - **Video**: [Watch on YouTube](https://www.youtube.com/watch?v=o5BzV11g3UI)
 
-[![Watch Securing the Ship of Theseus on YouTube](https://img.youtube.com/vi/o5BzV11g3UI/hqdefault.jpg)](https://www.youtube.com/watch?v=o5BzV11g3UI)
+[![Watch Securing the Ship of Theseus on YouTube](https://img.youtube.com/vi/o5BzV11g3UI/maxresdefault.jpg)](https://www.youtube.com/watch?v=o5BzV11g3UI)
 
 ## Abstract
 
