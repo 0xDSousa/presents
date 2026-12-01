@@ -59,6 +59,7 @@ Security engineering leader, CISSP, and OWASP Lisboa Chapter Leader. I speak on 
 | 2025&#8209;11&#8209;14 | BSides Lisbon 2025 | [It's the Middle of the Night; Do You Know Where Your Maintainers Are?](./2025-11-bsides-lisbon-maintainers/) | [Slides](./2025-11-bsides-lisbon-maintainers/slides.pdf)&nbsp;·&nbsp;[Video](https://www.youtube.com/watch?v=3lva99-vVf4) |
 | 2025&#8209;10&#8209;24 | Ubuntu Summit 25.10 | [Ratiocinor, ergo mente aegrotare possum](./2025-10-ubuntu-summit-2510-ratiocinor/) *(Lightning Talk)* | [Video](https://www.youtube.com/watch?v=GvCe6wNkP-g) |
 | 2025&#8209;04&#8209;09 | FIRST VulnCon 2025 | [Vulnerability Response of Last Resort](./2025-04-vulncon-vulnerability-response/) | [Video](https://www.youtube.com/watch?v=AqT5_tUBBdM) |
+| 2023&#8209;05&#8209;30 | OWASP Lisboa #03 | [One-Time Quantum-Resistant Fully-Homomorphic Padding Oracle](./2023-05-owasp-lisboa-03-padding-oracle/) | [Slides](./2023-05-owasp-lisboa-03-padding-oracle/slides.pdf)&nbsp;·&nbsp;[Video](https://www.youtube.com/watch?v=Nv2ILzcFKiw) |
 
 ---
 
