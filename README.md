@@ -5,7 +5,13 @@ Security engineering leader, CISSP, and OWASP Lisboa Chapter Leader. I speak on 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0xDSousa-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/0xDSousa)
 [![GitHub](https://img.shields.io/badge/GitHub-0xDSousa-181717?logo=github&logoColor=white)](https://github.com/0xDSousa)
 
-*Interested in having me speak at your conference, meetup, or podcast? Reach out on [LinkedIn](https://linkedin.com/in/0xDSousa).*
+*Interested in having me speak at your conference, meetup, or podcast? Reach out on [LinkedIn](https://linkedin.com/in/0xDSousa) (bio & background on my [GitHub profile](https://github.com/0xDSousa) and [CV](https://github.com/0xDSousa/resume/releases/latest/download/Diogo_Sousa_CV.pdf)).*
+
+---
+
+## Upcoming
+
+- **FOSDEM 2027** — Brussels, Belgium 🇧🇪 *(heading there in early 2027 — reach out on LinkedIn if you'd like to grab coffee or chat security/OSS)*
 
 ---
 
