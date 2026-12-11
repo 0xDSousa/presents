@@ -2,10 +2,12 @@
   <img src="assets/banner.svg" alt="Talks &amp; Slides — AppSec, open source sustainability, vulnerability management &amp; LLM security" width="100%" />
 </p>
 
-Security engineering leader, CISSP, and OWASP Lisboa Chapter Leader. I speak on AI and LLM security, open source vulnerability management, maintainer sustainability, cloud security, cryptography, and SBOMs.
+<p align="center">
+  <a href="https://linkedin.com/in/0xDSousa"><img src="https://img.shields.io/badge/LinkedIn-0xDSousa-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/0xDSousa"><img src="https://img.shields.io/badge/GitHub-0xDSousa-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0xDSousa-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/0xDSousa)
-[![GitHub](https://img.shields.io/badge/GitHub-0xDSousa-181717?logo=github&logoColor=white)](https://github.com/0xDSousa)
+Security engineering leader, CISSP, and OWASP Lisboa Chapter Leader. I speak on AI and LLM security, open source vulnerability management, maintainer sustainability, cloud security, cryptography, and SBOMs.
 
 *Interested in having me speak at your conference, meetup, or podcast? Reach out on [LinkedIn](https://linkedin.com/in/0xDSousa) (bio & background on my [GitHub profile](https://github.com/0xDSousa) and [CV](https://github.com/0xDSousa/resume/releases/latest/download/Diogo_Sousa_CV.pdf)).*
 
