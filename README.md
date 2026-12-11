@@ -1,4 +1,6 @@
-# Presentations & Talks — Diogo Sousa
+<p align="center">
+  <img src="assets/banner.svg" alt="Talks &amp; Slides — AppSec, open source sustainability, vulnerability management &amp; LLM security" width="100%" />
+</p>
 
 Security engineering leader, CISSP, and OWASP Lisboa Chapter Leader. I speak on AI and LLM security, open source vulnerability management, maintainer sustainability, cloud security, cryptography, and SBOMs.
 
