@@ -13,9 +13,9 @@ Security engineering leader, CISSP, and OWASP Lisboa Chapter Leader. I speak on 
 
 ---
 
-## Upcoming
+## Next Conference Appearance
 
-- **FOSDEM 2027** — Brussels, Belgium 🇧🇪 *(heading there in early 2027 — reach out on LinkedIn if you'd like to grab coffee or chat security/OSS)*
+- **FOSDEM 2027** — Brussels, Belgium 🇧🇪 *(attending in early 2027 — reach out on LinkedIn if you'd like to grab coffee or chat security & open source)*
 
 ---
 
